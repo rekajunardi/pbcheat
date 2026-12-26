@@ -1,4 +1,5 @@
-/ @name         pbq - pbmobile assist
+// ==UserScript==
+// @name         pbq - pbmobile assist
 // @namespace    local.pbq
 // @version      4.2
 // @description  pbmobile: panel in-game (PC + HP) + box ESP musuh + sticky auto-headshot aimbot + no recoil
